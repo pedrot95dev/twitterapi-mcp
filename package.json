@@ -1,7 +1,10 @@
 {
-  "name": "twitterapi.mcp",
+  "name": "@pedrot95dev/twitterapi.mcp",
   "version": "0.1.0",
   "mcpName": "io.github.pedrot95dev/twitterapi",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "MCP server that exposes twitterapi.io endpoints (read + write) as tools for AI agents and MCP hosts.",
   "type": "module",
   "bin": {
