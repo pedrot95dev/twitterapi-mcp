@@ -1,4 +1,4 @@
-# twitterapi-mcp
+# twitterapi.mcp
 
 MCP server that exposes [twitterapi.io](https://twitterapi.io) endpoints as tools for AI agents and MCP hosts. Written in TypeScript, distributed on npm, runnable with a single `npx` command.
 
@@ -46,7 +46,7 @@ only if you need write actions.
   "mcpServers": {
     "twitterapi": {
       "command": "npx",
-      "args": ["-y", "twitterapi-mcp"],
+      "args": ["-y", "twitterapi.mcp"],
       "env": {
         "TWITTERAPI_IO_KEY": "your_key_here",
         "TWITTERAPI_IO_AUTH_TOKEN": "your_auth_token_cookie",
@@ -58,7 +58,7 @@ only if you need write actions.
 }
 ```
 
-`npx -y twitterapi-mcp` downloads and runs the latest published version. Only
+`npx -y twitterapi.mcp` downloads and runs the latest published version. Only
 Node.js (>= 18) is required — no global install needed.
 
 **Other MCP hosts (e.g. Cursor):** add the same `npx` command + env vars in the

@@ -1,10 +1,11 @@
 {
-  "name": "twitterapi-mcp",
+  "name": "twitterapi.mcp",
   "version": "0.1.0",
+  "mcpName": "io.github.pedrot95dev/twitterapi",
   "description": "MCP server that exposes twitterapi.io endpoints (read + write) as tools for AI agents and MCP hosts.",
   "type": "module",
   "bin": {
-    "twitterapi-mcp": "dist/index.js"
+    "twitterapi.mcp": "dist/index.js"
   },
   "main": "dist/index.js",
   "files": [
@@ -20,11 +21,12 @@
     "build": "tsc",
     "dev": "tsc --watch",
     "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
     "prepublishOnly": "npm run build"
   },
   "keywords": [
     "mcp",
-    "modelcontextprotocol",
+    "model-context-protocol",
     "twitter",
     "twitterapi",
     "x",
@@ -35,11 +37,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pedrot95dev/twitterapi-mcp.git"
+    "url": "git+https://github.com/pedrot95dev/twitterapi.mcp.git"
   },
-  "homepage": "https://github.com/pedrot95dev/twitterapi-mcp#readme",
+  "homepage": "https://github.com/pedrot95dev/twitterapi.mcp#readme",
   "bugs": {
-    "url": "https://github.com/pedrot95dev/twitterapi-mcp/issues"
+    "url": "https://github.com/pedrot95dev/twitterapi.mcp/issues"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.29.0",
