@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.pedrot95dev/twitterapi",
-  "description": "Read and write X/Twitter via twitterapi.io: fetch user mentions, walk a tweet's conversation thread, and create or delete tweets.",
+  "description": "Read/write X (Twitter) via twitterapi.io: mentions, thread context, create and delete tweets.",
   "repository": {
     "url": "https://github.com/pedrot95dev/twitterapi.mcp",
     "source": "github"
@@ -18,28 +18,28 @@
       "environmentVariables": [
         {
           "name": "TWITTERAPI_IO_KEY",
-          "description": "twitterapi.io API key (x-api-key) from https://twitterapi.io/dashboard. Required for all tools.",
+          "description": "twitterapi.io API key (x-api-key). Required for all tools.",
           "isRequired": true,
           "isSecret": true,
           "format": "string"
         },
         {
           "name": "TWITTERAPI_IO_AUTH_TOKEN",
-          "description": "auth_token cookie from a logged-in X browser session. Required only for write tools (create_tweet, delete_tweet).",
+          "description": "auth_token cookie from a logged-in X session. Write tools only.",
           "isRequired": false,
           "isSecret": true,
           "format": "string"
         },
         {
           "name": "TWITTERAPI_IO_CT0",
-          "description": "ct0 cookie from the same logged-in X session. Required only for write tools.",
+          "description": "ct0 cookie from the same logged-in X session. Write tools only.",
           "isRequired": false,
           "isSecret": true,
           "format": "string"
         },
         {
           "name": "TWITTERAPI_IO_PROXY",
-          "description": "Residential proxy http://user:pass@ip:port required by the write endpoints. Required only for write tools.",
+          "description": "Residential proxy (http://user:pass@ip:port). Write tools only.",
           "isRequired": false,
           "isSecret": true,
           "format": "string"
