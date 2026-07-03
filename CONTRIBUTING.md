@@ -1,4 +1,4 @@
-# Contributing to twitterapi.mpc
+# Contributing to twitterapi-mcp
 
 Thanks for your interest in contributing!
 
@@ -39,7 +39,7 @@ production, the MCP host supplies these as environment variables instead.
 npm run build
 node dist/index.js
 # or, after `npm link` / global install:
-twitterapi-mpc
+twitterapi-mcp
 ```
 
 It speaks stdio (standard MCP transport) and waits for an MCP client to connect.
